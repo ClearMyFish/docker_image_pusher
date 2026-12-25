@@ -45,7 +45,8 @@
 #linuxserver/smokeping:2.9.0
 #justsong/one-api
 #dhi.io/tailscale:1
-tailscale/tailscale:stable
+#tailscale/tailscale:stable
+node:16
 
 #支持私库
 #r.gitlab.aiunicorn.com/base/mirror/12.3.2-cudnn9-runtime-ubuntu22.04
@@ -96,7 +97,8 @@ tailscale/tailscale:stable
 #mcr.microsoft.com/playwright:v1.58.1-noble
 #linuxserver/smokeping:2.9.0
 #justsong/one-api
-tailscale/tailscale:stable
+#tailscale/tailscale:stable
+node:16
 
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
